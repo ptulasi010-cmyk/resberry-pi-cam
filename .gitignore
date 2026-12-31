@@ -5,3 +5,5 @@ __pycache__/
 .env
 .env.*
 !.env.example
+borewell_state.json
+.borewell_state.*.tmp
